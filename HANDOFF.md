@@ -1,5 +1,13 @@
 # HANDOFF: Broadsheet redesign
 
+## University of Parma seminar and CV
+
+- Moved the 3 December 2026 seminar to Talks at the user's request and linked the original interactive HTML. The built asset matches the presentation source byte for byte.
+- Expanded the talk summary and added the University of Parma announcement.
+- Jekyll build passed with a temporary Ruby 4 compatibility Gemfile outside the repository. Local preview runs at http://127.0.0.1:4000.
+- Verified listing, post, metadata, responsive layout at 320/400/768/1440 px, keyboard navigation and a working demo response in Chromium.
+- Replaced the site's CV with the approved four-page PDF and verified that Jekyll serves the identical file. The PDF links to the interactive presentation on the public site URL.
+
 Last updated: 2026-10-03
 
 ## Goal

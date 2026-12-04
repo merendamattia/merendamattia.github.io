@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Talks
-description: Conference and academic talks by Saverio Mattia Merenda on static analysis and EVM bytecode analysis.
+description: Conference and academic talks by Saverio Mattia Merenda on AI agent safety, static analysis, and EVM bytecode analysis.
 ---
 
 <main class="list-main">
